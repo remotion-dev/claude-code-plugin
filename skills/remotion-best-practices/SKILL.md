@@ -1,7 +1,7 @@
 ---
 name: remotion-best-practices
 description: Router for all Remotion skills
-version: 4.0.548
+version: 4.0.549
 ---
 
 ## Preserve user changes
@@ -12,35 +12,35 @@ If you detect a surprising change made in the meanwhile, don't overwrite it, ass
 
 ## Creating a video
 
-If the user asks to make, create, or build a new video or composition, load [Create a new Remotion video](./remotion-create/REFERENCE.md), whether or not a Remotion project already exists.
+If the user asks to make, create, or build a new video or composition, load Create a new Remotion video (`remotion-create` skill), whether or not a Remotion project already exists.
 
 ## New project setup
 
-If no Remotion project currently exists, load [Create a new Remotion project](./remotion-create/REFERENCE.md)
+If no Remotion project currently exists, load Create a new Remotion project (`remotion-create` skill)
 
 ## React Markup Best Practices
 
-If you are writing Remotion React Markup, load [Remotion Markup Best Practices](./remotion-markup/REFERENCE.md)
+If you are writing Remotion React Markup, load Remotion Markup Best Practices (`remotion-markup` skill)
 
 ## Elements
 
-To install Elements, reusable video components from Element libraries, load [Elements](./remotion-elements/REFERENCE.md).
+To install Elements, reusable video components from Element libraries, load Elements (`remotion-elements` skill).
 Also load it when given an Element page URL or an Element library URL.
 
 ## Maps
 
-For static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, or 3D geographic flyovers, load [Remotion Maps](./remotion-maps/REFERENCE.md).
+For static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, or 3D geographic flyovers, load Remotion Maps (`remotion-maps` skill).
 
 ## Multimedia
 
-For achieving multimedia tasks in the browser, such as trimming, cropping videos, or getting metadata from them, load [Remotion Multimedia](./remotion-multimedia/REFERENCE.md)
+For achieving multimedia tasks in the browser, such as trimming, cropping videos, or getting metadata from them, load Remotion Multimedia (`remotion-multimedia` skill)
 
 For video matting, background removal, or placing content behind a subject,
-load [Remotion Markup](./remotion-markup/REFERENCE.md).
+load Remotion Markup (`remotion-markup` skill).
 
 ## Interactivity
 
-New markup is editable in Studio by default. When writing or restructuring markup, load [Interactivity Best Practices](./remotion-interactivity/REFERENCE.md).
+New markup is editable in Studio by default. When writing or restructuring markup, load Interactivity Best Practices (`remotion-interactivity` skill).
 
 ## Open the preview
 
@@ -81,7 +81,7 @@ npx remotion studio
 
 ### More options
 
-To launch a project in Remotion Studio, open its exact local URL, or configure Studio CLI flags, load [Remotion Studio](./remotion-studio/REFERENCE.md).
+To launch a project in Remotion Studio, open its exact local URL, or configure Studio CLI flags, load Remotion Studio (`remotion-studio` skill).
 
 ## Render the video
 
@@ -94,29 +94,29 @@ The preview also has a more intuitive rendering interface, so consider using it 
 npx remotion render
 ```
 
-For more options, see [Rendering](./remotion-render/REFERENCE.md).
+For more options, see Rendering (`remotion-render` skill).
 
-For advanced rendering beyond simple `npx remotion render`, see: [Rendering Best Practices](./remotion-render/REFERENCE.md)
+For advanced rendering beyond simple `npx remotion render`, see: Rendering Best Practices (`remotion-render` skill)
 
 ## Captions
 
-When working with Captions, load [Remotion Captions](./remotion-captions/REFERENCE.md).
+When working with Captions, load Remotion Captions (`remotion-captions` skill).
 
 ## Creating a SaaS, automation or application
 
-Use the [Remotion SaaS skill](./remotion-saas/REFERENCE.md) for knowledge about Remotion-powered SaaS apps, such as `<Player>`, rendering on Lambda, Vercel, Cloudflare, via Express.js, client-side rendering, or for finding the right SaaS template.
+Use the Remotion SaaS skill (`remotion-saas` skill) for knowledge about Remotion-powered SaaS apps, such as `<Player>`, rendering on Lambda, Vercel, Cloudflare, via Express.js, client-side rendering, or for finding the right SaaS template.
 
 ## Looking up Remotion APIs and documentation
 
-To find and read current Remotion documentation, load [Remotion Docs](./remotion-docs/REFERENCE.md).
+To find and read current Remotion documentation, load Remotion Docs (`remotion-docs` skill).
 
 ## Licensing
 
-For Remotion license information, FAQs, terms, or buying a license, load [Remotion License](./remotion-license/REFERENCE.md).
+For Remotion license information, FAQs, terms, checkout, or project team management, load Remotion License (`remotion-license` skill).
 
 ## Upgrading
 
-To upgrade Remotion, related packages, compatible Mediabunny packages, and installed Remotion Agent Skills, load [Remotion Upgrade](./remotion-upgrade/REFERENCE.md).
+To upgrade Remotion, related packages, compatible Mediabunny packages, and installed Remotion Agent Skills, load Remotion Upgrade (`remotion-upgrade` skill).
 
 ## Deploy Remotion Studio
 
