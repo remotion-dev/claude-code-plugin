@@ -1,7 +1,7 @@
 ---
 name: remotion-license
 description: Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations.
-version: 4.0.556
+version: 4.0.557
 ---
 
 # Remotion License
@@ -44,7 +44,7 @@ Navigate to the [Remotion Dashboard](https://www.remotion.dev/dashboard) in a We
 5. To proceed with the purchase, call `start_license_checkout` in the same tab with `projectSlug` and the returned `previewId`. Include the user's `usagePurpose` if the project has no saved description. If the preview is stale, repeat the preview and review the new quote. The user accepts the terms in the browser and completes payment in Stripe Checkout.
 6. After Stripe returns to the dashboard, call `get_license` with `projectSlug` to verify the license is active before reporting a successful purchase.
 
-### After buying a license
+### After buying a license
 
 #### Add team members using Remotion MCP
 
