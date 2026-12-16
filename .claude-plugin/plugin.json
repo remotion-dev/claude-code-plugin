@@ -2,8 +2,8 @@
 	"$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
 	"name": "remotion",
 	"displayName": "Remotion",
-	"version": "4.0.558",
-	"description": "Remotion video creation skills — best practices, animations, audio, captions, 3D, and more for building programmatic videos with React.",
+	"version": "4.0.559",
+	"description": "Create videos with React. On request, Remotion writes project files, assets and configuration, and installs or updates project dependencies.",
 	"author": {
 		"name": "Remotion",
 		"email": "hi@remotion.dev",
