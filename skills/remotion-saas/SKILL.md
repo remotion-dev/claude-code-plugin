@@ -1,7 +1,7 @@
 ---
 name: remotion-saas
 description: Build an app with Remotion
-version: 4.0.559
+version: 4.0.560
 ---
 
 One can build apps with Remotion.  

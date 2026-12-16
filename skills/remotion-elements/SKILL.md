@@ -1,7 +1,7 @@
 ---
 name: remotion-elements
 description: Find and preview reusable video components such as titles, backgrounds, charts and caption styles. With user approval, add an Element to a project or register a library in Remotion Studio. Use when given an Element page URL or library URL, or when a video needs a ready-made component.
-version: 4.0.559
+version: 4.0.560
 ---
 
 # Elements

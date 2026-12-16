@@ -1,7 +1,7 @@
 ---
 name: remotion-upgrade
 description: Upgrade Remotion and related project dependencies on request
-version: 4.0.559
+version: 4.0.560
 ---
 
 # Upgrade Remotion
