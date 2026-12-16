@@ -1,7 +1,7 @@
 ---
 name: remotion-render
 description: Export a Remotion video, still image, or editable OpenTimelineIO timeline
-version: 4.0.557
+version: 4.0.558
 ---
 
 ## General rendering strategy

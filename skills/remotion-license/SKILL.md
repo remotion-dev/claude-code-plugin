@@ -1,7 +1,7 @@
 ---
 name: remotion-license
 description: Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations.
-version: 4.0.557
+version: 4.0.558
 ---
 
 # Remotion License
